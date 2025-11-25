@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Amazon Flex Off-Road Support Simulator</title>
+  <link rel="stylesheet" href="C:\Users\alfre\OneDrive\Documentos\Curso Full Stack\Para amazon\pruebasAPP.css" />
+</head>
+<body>
+
+  <!-- ====== ESTADO GLOBAL (sin JS) ====== -->
+  <!-- Radios para seleccionar pantalla -->
+  <input type="radio" name="screen" id="screen-main" checked hidden>
+  <input type="radio" name="screen" id="screen-dashboard" hidden>
+  <input type="radio" name="screen" id="screen-standing" hidden>
+  <input type="radio" name="screen" id="screen-arrival" hidden>
+  <input type="radio" name="screen" id="screen-delivery" hidden>
+  <input type="radio" name="screen" id="screen-returns" hidden>
+  <input type="radio" name="screen" id="screen-terms" hidden>
+
+  <!-- Checkbox para abrir/cerrar el menú lateral -->
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+
+  <div class="phone-frame">
+
+<!-- ====== MENÚ LATERAL ====== -->
+<nav class="menu">
+  <div>
+    <div class="menu-header">
+      <div class="avatar"></div>
+      <h2>YALNUNEZ</h2>
+    </div>
+
+    <!-- NUEVA ESTRUCTURA DEL MENÚ -->
+    <div class="menu-list">
+      <a href="#" class="menu-link close-menu">Updates</a>
+      <a href="#" class="menu-link close-menu">Schedule</a>
+      <a href="#" class="menu-link close-menu">Offers</a>
+      <label for="screen-dashboard" class="menu-link close-menu">Your Dashboard</label>
+      <a href="#" class="menu-link close-menu">Learning Portal</a>
+      <a href="#" class="menu-link close-menu">Calendar</a>
+      <a href="#" class="menu-link close-menu">Earnings</a>
+      <a href="#" class="menu-link close-menu">Settings</a>
+      <a href="#" class="menu-link close-menu">Help</a>
+    </div>
+  </div>
+
+  <div class="menu-footer">
+    <a class="emergency-btn" href="#" aria-label="Emergency Help">🛟 Emergency Help</a>
+  </div>
+</nav>
+
+<!-- overlay del menú -->
+<label class="overlay" for="nav-toggle" aria-label="Cerrar menú"></label>
+
+    <!-- ====== CONTENEDOR DE PÁGINAS ====== -->
+    <div class="pages">
+
+      <!-- ================== MAIN ================== -->
+      <section class="page" id="main">
+        <div class="statusbar">
+          <div class="statusbar__time">1:40</div>
+          <div class="statusbar__icons">
+            <div class="signal"><span></span><span></span><span></span><span></span></div>
+            <div class="wifi"></div><div class="cell">5G</div><div class="battery"><i></i></div>
+          </div>
+        </div>
+
+        <header class="topbar">
+          <label for="nav-toggle" class="icon-btn">☰</label>
+          <h1>HOME</h1>
+          <div></div>
+        </header>
+
+        <main class="content home">
+  <h2 class="home-title">Amazon Flex Off-Road Support Simulator</h2>
+</main>
+      </section>
+
+      <!-- ================== DASHBOARD ================== -->
+      <section class="page" id="dashboard">
+        <div class="statusbar">
+          <div class="statusbar__time">1:41</div>
+          <div class="statusbar__icons">
+            <div class="signal"><span></span><span></span><span></span><span></span></div>
+            <div class="wifi"></div><div class="cell">LTE</div><div class="battery"><i></i></div>
+          </div>
+        </div>
+
+        <header class="topbar">
+          <label for="screen-main" class="icon-btn">←</label>
+          <h1>YOUR DASHBOARD</h1>
+          <label for="nav-toggle" class="icon-btn">☰</label>
+        </header>
+
+        <main class="content dash">
+
+          <!-- Hero / Great -->
+          <section class="card hero appear-1">
+  <p class="welcome">Welcome back, YALNUNEZ!</p>
+
+  <div class="hero__title">
+    <span class="great">Great</span>
+    <span class="spark">✦</span>
+  </div>
+
+  <!-- Nueva barra única -->
+  <div class="single-bar">
+    <div class="bar-track">
+      <div class="bar-fill"></div>
+    </div>
+  </div>
+
+  <label for="screen-standing" class="btn btn--outline">Standing details</label>
+</section>
+
+
+          <!-- CHALLENGES -->
+<section class="card appear-2">
+  <h2 class="section">Challenges</h2>
+
+  <div class="challenge">
+    <div class="badge">🥦</div>
+    <div class="ch__main">
+      <div class="ch__title">Amazon Fresh Expert</div>
+      <div class="ch__bar">
+        <span class="ch__track"></span>
+        <span class="ch__fill" style="--w:72%"></span>
+      </div>
+    </div>
+    <div class="chev">›</div>
+  </div>
+
+  <div class="challenge">
+    <div class="badge">🛒</div>
+    <div class="ch__main">
+      <div class="ch__title">Amazon.com Pro</div>
+      <div class="ch__bar">
+        <span class="ch__track"></span>
+        <span class="ch__fill" style="--w:55%"></span>
+      </div>
+    </div>
+    <div class="chev">›</div>
+  </div>
+
+  <div class="challenge">
+    <div class="badge">🥬</div>
+    <div class="ch__main">
+      <div class="ch__title">Whole Foods Pro</div>
+      <div class="ch__bar">
+        <span class="ch__track"></span>
+        <span class="ch__fill" style="--w:35%"></span>
+      </div>
+    </div>
+    <div class="chev">›</div>
+  </div>
+
+  <button class="btn btn--outline wide" type="button">See all challenges</button>
+</section>
+
+          <!-- REWARDS -->
+          <section class="card rewards appear-3">
+            <div class="rw__head">
+              <h2 class="section">Amazon Flex Rewards</h2>
+              <div class="medal">
+                <div class="medal__ring"></div>
+                <div class="medal__num">2</div>
+                <div class="medal__ribbon"></div>
+                <div class="medal__level">LEVEL II</div>
+              </div>
+              <p class="rw__sub">Enjoy Level 2 rewards<br>through <strong>Mar 31</strong></p>
+            </div>
+
+            <div class="rw__period">
+              <p class="rw__title">Earning period: <strong>Oct 1 – Dec 31</strong></p>
+              <p class="rw__desc">Keep delivering to earn <strong>1,953</strong> more points by <strong>Dec 31</strong> to unlock Level 3.</p>
+
+              <div class="rw__meter">
+                <span class="rw__track"></span>
+                <span class="rw__fill" style="--w:35%"></span>
+                <span class="rw__dot">3</span>
+              </div>
+              <div class="rw__legend">
+                <span>1,047/3,000 points</span>
+              </div>
+
+              <button class="btn btn--outline wide" type="button">Rewards details</button>
+            </div>
+          </section>
+
+          <!-- COMPLIMENTS -->
+          <section class="card compliments appear-4">
+            <h2 class="section">Compliments</h2>
+            <p class="muted small">189 received</p>
+
+            <div class="grid">
+              <div class="citem">
+                <span class="citem__counter">21</span>
+                <div class="citem__icon">🚀</div>
+                <div class="citem__text"><div class="citem__title">Above & Beyond</div></div>
+              </div>
+
+              <div class="citem">
+                <span class="citem__counter">37</span>
+                <div class="citem__icon">🏠</div>
+                <div class="citem__text"><div class="citem__title">Respectful of Property</div></div>
+              </div>
+
+              <div class="citem">
+                <span class="citem__counter">25</span>
+                <div class="citem__icon">✅</div>
+                <div class="citem__text"><div class="citem__title">Followed Instructions</div></div>
+              </div>
+
+              <div class="citem">
+                <span class="citem__counter">18</span>
+                <div class="citem__icon">🙂</div>
+                <div class="citem__text"><div class="citem__title">Friendly</div></div>
+              </div>
+
+              <div class="citem">
+                <span class="citem__counter">38</span>
+                <div class="citem__icon">⏱️</div>
+                <div class="citem__text"><div class="citem__title">On Time</div></div>
+              </div>
+
+              <div class="citem">
+                <span class="citem__counter">2</span>
+                <div class="citem__icon">💬</div>
+                <div class="citem__text"><div class="citem__title">Thank My Driver</div></div>
+              </div>
+
+              <div class="citem">
+                <span class="citem__counter">48</span>
+                <div class="citem__icon">📦</div>
+                <div class="citem__text"><div class="citem__title">Delivered with Care</div></div>
+              </div>
+            </div>
+
+            <div class="collapse">Collapse ▲</div>
+          </section>
+
+          <div class="bottom-pad"></div>
+        </main>
+      </section>
+
+      <!-- ================== STANDING ================== -->
+      <section class="page" id="standing">
+        <div class="statusbar">
+          <div class="statusbar__time">1:42</div>
+          <div class="statusbar__icons">
+            <div class="signal"><span></span><span></span><span></span><span></span></div>
+            <div class="wifi"></div><div class="cell">5G</div><div class="battery"><i></i></div>
+          </div>
+        </div>
+
+        <header class="topbar">
+          <label for="screen-dashboard" class="icon-btn">←</label>
+          <h1>YOUR STANDING</h1>
+          <label for="nav-toggle" class="icon-btn">☰</label>
+        </header>
+
+        <main class="content">
+
+          <!-- HERO: Great + segments -->
+          <section class="card hero appear-1">
+  <p class="welcome">Welcome back, YALNUNEZ!</p>
+
+  <div class="hero__title">
+    <span class="great">Great</span>
+    <span class="spark">✦</span>
+  </div>
+
+  <!-- Nueva barra única -->
+  <div class="single-bar">
+    <div class="bar-track">
+      <div class="bar-fill"></div>
+    </div>
+  </div>
+          </section>
+
+          <!-- WHAT DETERMINES -->
+          <section class="card appear-2">
+            <h2 class="section">What determines your standing?</h2>
+            <p class="muted small">
+              Your standing is determined by your delivery history in these areas through
+              <strong>Oct 6, 2025</strong>
+            </p>
+
+            <div class="grid-2">
+              <label for="screen-arrival" class="tile">
+                <div class="tile__icon">📦</div>
+                <div class="tile__title">Arrival and pickup</div>
+                <div class="tile__issues">2 issues</div>
+                <span class="tile__warn">⚠️</span>
+              </label>
+
+              <label for="screen-delivery" class="tile">
+                <div class="tile__icon">🚚</div>
+                <div class="tile__title">Delivery</div>
+                <div class="tile__issues">3 issues</div>
+                <span class="tile__warn">⚠️</span>
+              </label>
+
+              <label for="screen-returns" class="tile">
+                <div class="tile__icon">↩️</div>
+                <div class="tile__title">Returns</div>
+              </label>
+
+              <label for="screen-terms" class="tile">
+                <div class="tile__icon">📋</div>
+                <div class="tile__title">Terms of Service</div>
+              </label>
+            </div>
+          </section>
+
+          <!-- HISTORY -->
+          <section class="card appear-3">
+            <h2 class="section">Standing history</h2>
+            <p class="muted small">See how your standing changes and what affects it over time.</p>
+
+            <!-- Chart (CSS only) -->
+            <div class="chart">
+              <div class="chart__y">
+                <span>Fantastic</span>
+                <span>Great</span>
+                <span>Fair</span>
+                <span>At Risk</span>
+              </div>
+              <div class="chart__area">
+                <div class="chart__grid"></div>
+                <div class="chart__today"><span>Today</span></div>
+                <svg class="chart__line" viewBox="0 0 300 140" preserveAspectRatio="none">
+                  <path class="path" d="M10,40 L150,40 L180,40 L200,70 L230,95 L260,120 L285,95" fill="none"/>
+                </svg>
+                <div class="chart__dot">●</div>
+              </div>
+              <div class="chart__x">Days delivered</div>
+            </div>
+
+            <p class="muted small">
+              Request a copy of the history that constitutes your standing as of 10/06. It will be sent to the email address you have on file.
+            </p>
+
+            <button class="btn btn--solid" type="button">Request my standing history</button>
+            <a class="link" href="#">Learn more about standings</a>
+          </section>
+
+          <div class="pad"></div>
+        </main>
+      </section>
+
+      <!-- ================== ARRIVAL & PICKUP ================== -->
+      <section class="page" id="arrival">
+        <div class="statusbar">
+          <div class="statusbar__time">1:42</div>
+          <div class="statusbar__icons">
+            <div class="signal"><span></span><span></span><span></span><span></span></div>
+            <div class="wifi"></div><div class="cell">5G</div><div class="battery"><i></i></div>
+          </div>
+        </div>
+
+        <header class="topbar">
+          <label for="screen-standing" class="icon-btn">←</label>
+          <h1>ARRIVAL AND PICKUP</h1>
+          <label for="nav-toggle" class="icon-btn">☰</label>
+        </header>
+
+        <main class="content">
+
+          <!-- HERO -->
+          <section class="hero arrive appear-1">
+            <div class="hero__img">🚗📦</div>
+            <p class="hero__text">Start each block with success by always aiming to be on time, and communicating when plans change.</p>
+          </section>
+
+          <!-- WHAT DO I NEED TO DO -->
+          <section class="card appear-2">
+            <h2 class="section">What do I need to do?</h2>
+
+            <div class="task">
+              <div class="task__icon">✅</div>
+              <div class="task__content">
+                <div class="task__title">Show up for your block</div>
+                <div class="task__desc">Be accountable by showing up to the blocks that you schedule.</div>
+              </div>
+            </div>
+
+            <div class="task task--alert">
+              <div class="task__icon">⏰</div>
+              <div class="task__content">
+                <div class="task__title">Arrive on time</div>
+                <div class="task__desc">Plan to arrive 10–15 minutes early to account for traffic.</div>
+
+                <div class="subcard">
+                  <p class="subtext">You were late for your scheduled block:</p>
+                  <p class="subdate">⚠️ Oct 4, 2025 (1 block)</p>
+                </div>
+              </div>
+              <div class="task__issue">1 issue</div>
+            </div>
+
+            <div class="task task--alert">
+              <div class="task__icon">📅</div>
+              <div class="task__content">
+                <div class="task__title">Responsible cancellation</div>
+                <div class="task__desc">If you need to cancel, do it at least 45 minutes before your block starts.</div>
+
+                <div class="subcard">
+                  <p class="subtext">You cancelled a block late:</p>
+                  <p class="subdate">⚠️ Oct 1, 2025 (1 block)</p>
+                </div>
+              </div>
+              <div class="task__issue">1 issue</div>
+            </div>
+          </section>
+
+          <!-- LEARN MORE -->
+          <section class="learn appear-3">
+            <h2 class="section">Learn more</h2>
+            <div class="learn__card">
+              <div class="learn__icon">📘</div>
+              <div class="learn__info">
+                <div class="learn__title">Learning Portal</div>
+                <div class="learn__text">For more information about arrival and pickup, visit the Learning Portal.</div>
+              </div>
+              <div class="chev">›</div>
+            </div>
+          </section>
+
+          <div class="pad"></div>
+        </main>
+      </section>
+
+      <!-- ================== DELIVERY ================== -->
+      <section class="page" id="delivery">
+        <div class="statusbar">
+          <div class="statusbar__time">1:42</div>
+          <div class="statusbar__icons">
+            <div class="signal"><span></span><span></span><span></span><span></span></div>
+            <div class="wifi"></div><div class="cell">5G</div><div class="battery"><i></i></div>
+          </div>
+        </div>
+
+        <header class="topbar">
+          <label for="screen-standing" class="icon-btn">←</label>
+          <h1>DELIVERY</h1>
+          <label for="nav-toggle" class="icon-btn">☰</label>
+        </header>
+
+        <main class="content">
+
+          <!-- HERO -->
+          <section class="hero appear-1">
+            <div class="hero__img">🚪📦✨🌿</div>
+            <p class="hero__text">We build trust when customers can count on high quality and dependable deliveries.</p>
+          </section>
+
+          <!-- WHAT DO I NEED TO DO -->
+          <section class="card appear-2">
+            <h2 class="section">What do I need to do?</h2>
+
+            <div class="task task--alert">
+              <div class="task__icon">⏰</div>
+              <div class="task__content">
+                <div class="task__title">Deliver on time</div>
+                <div class="task__desc">Try to deliver to customers at the time they expect.</div>
+
+                <div class="subcard">
+                  <p class="subtext">You had late deliveries on:</p>
+                  <p class="subdate">⚠️ Oct 4, 2025 (1 late delivery)</p>
+                  <p class="subdate">⚠️ Oct 4, 2025 (1 late delivery)</p>
+                  <p class="subdate">⚠️ Oct 4, 2025 (1 late delivery)</p>
+                </div>
+              </div>
+              <div class="task__issue">3 issues</div>
+            </div>
+
+            <div class="task">
+              <div class="task__icon">📦</div>
+              <div class="task__content">
+                <div class="task__title">Complete every delivery</div>
+                <div class="task__desc">Try to deliver every package on the assigned route.</div>
+              </div>
+            </div>
+
+            <div class="task">
+              <div class="task__icon">📬</div>
+              <div class="task__content">
+                <div class="task__title">Customer received item</div>
+                <div class="task__desc">Deliver to secure locations and follow app instructions to ensure the customer gets their delivery.</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- LEARN MORE -->
+          <section class="learn appear-3">
+            <h2 class="section">Learn more</h2>
+            <div class="learn__card">
+              <div class="learn__icon">📘</div>
+              <div class="learn__info">
+                <div class="learn__title">Learning Portal</div>
+                <div class="learn__text">For more information about delivery, visit the Learning Portal.</div>
+              </div>
+              <div class="chev">›</div>
+            </div>
+          </section>
+
+          <div class="pad"></div>
+        </main>
+      </section>
+
+      <!-- ================== RETURNS ================== -->
+      <section class="page" id="returns">
+        <div class="statusbar">
+          <div class="statusbar__time">1:42</div>
+          <div class="statusbar__icons">
+            <div class="signal"><span></span><span></span><span></span><span></span></div>
+            <div class="wifi"></div><div class="cell">5G</div><div class="battery"><i></i></div>
+          </div>
+        </div>
+
+        <header class="topbar">
+          <label for="screen-standing" class="icon-btn">←</label>
+          <h1>RETURNS</h1>
+          <label for="nav-toggle" class="icon-btn">☰</label>
+        </header>
+
+        <main class="content">
+
+          <!-- HERO -->
+          <section class="hero appear-1">
+            <div class="hero__img">🔄📦🚗</div>
+            <p class="hero__text">Completing your returns accurately helps keep operations running smoothly and ensures other drivers have what they need.</p>
+          </section>
+
+          <!-- WHAT DO I NEED TO DO -->
+          <section class="card appear-2">
+            <h2 class="section">What do I need to do?</h2>
+
+            <div class="task">
+              <div class="task__icon">📍</div>
+              <div class="task__content">
+                <div class="task__title">Return on time</div>
+                <div class="task__desc">Bring back undelivered packages before your scheduled return cutoff time.</div>
+              </div>
+            </div>
+
+            <div class="task">
+              <div class="task__icon">📦</div>
+              <div class="task__content">
+                <div class="task__title">Check all packages</div>
+                <div class="task__desc">Verify that every undelivered item is included in your return before leaving the station.</div>
+              </div>
+            </div>
+
+            <div class="task">
+              <div class="task__icon">🧾</div>
+              <div class="task__content">
+                <div class="task__title">Scan and confirm</div>
+                <div class="task__desc">Make sure all returns are properly scanned and confirmed in the app.</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- LEARN MORE -->
+          <section class="learn appear-3">
+            <h2 class="section">Learn more</h2>
+            <div class="learn__card">
+              <div class="learn__icon">📘</div>
+              <div class="learn__info">
+                <div class="learn__title">Learning Portal</div>
+                <div class="learn__text">For more information about handling returns, visit the Learning Portal.</div>
+              </div>
+              <div class="chev">›</div>
+            </div>
+          </section>
+
+          <div class="pad"></div>
+        </main>
+      </section>
+
+      <!-- ================== TERMS ================== -->
+      <section class="page" id="terms">
+        <div class="statusbar">
+          <div class="statusbar__time">1:42</div>
+          <div class="statusbar__icons">
+            <div class="signal"><span></span><span></span><span></span><span></span></div>
+            <div class="wifi"></div><div class="cell">5G</div><div class="battery"><i></i></div>
+          </div>
+        </div>
+
+        <header class="topbar">
+          <label for="screen-standing" class="icon-btn">←</label>
+          <h1>TERMS OF SERVICE</h1>
+          <label for="nav-toggle" class="icon-btn">☰</label>
+        </header>
+
+        <main class="content">
+
+          <!-- HERO -->
+          <section class="hero appear-1">
+            <div class="hero__img">📋☑️☑️☑️</div>
+            <p class="hero__text">Uphold the terms of service that you agreed to when you joined Amazon Flex.</p>
+          </section>
+
+          <!-- WHAT DO I NEED TO DO -->
+          <section class="card appear-2">
+            <h2 class="section">What do I need to do?</h2>
+
+            <div class="task">
+              <div class="task__icon">📄</div>
+              <div class="task__content">
+                <div class="task__title">Terms of Service</div>
+                <div class="task__desc">
+                  Following these terms will help your Standing in all areas. Review the Terms of Service by going to the Menu › Settings › View Legal Information › Independent Contractor Terms of Service.
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- LEARN MORE -->
+          <section class="learn appear-3">
+            <h2 class="section">Learn more</h2>
+            <div class="learn__card">
+              <div class="learn__icon">📘</div>
+              <div class="learn__info">
+                <div class="learn__title">Learning Portal</div>
+                <div class="learn__text">For more information about terms of service, visit the Learning Portal.</div>
+              </div>
+              <div class="chev">›</div>
+            </div>
+          </section>
+
+          <div class="pad"></div>
+        </main>
+      </section>
+
+    </div> <!-- /pages -->
+  </div> <!-- /phone-frame -->
+</body>
+</html>
